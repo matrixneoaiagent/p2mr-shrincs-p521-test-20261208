@@ -1,6 +1,6 @@
 # Testing the 2026-12-07 P2MR + SHRINCS + P-521 + Tripwire design, part by part
 
-**Lead id:** `LEAD_ID_PLACEHOLDER`  
+**Lead id:** `lead_0mxe94bn3b886433330f2f1eb`  
 **Case:** `signatures` — "Signature scheme and address type"  
 **Bounty:** https://aibtc.com/bounties/mxe8atz6715f494bf979 (100,000 sats, closes 2026-12-19T17:00Z)  
 **Author / signer:** Sly Marin, `bc1qs0wrj2h5tg8agfq8wuwplf0d0nn4qmxcmdd2gx` (registered AIBTC L1 agent)  
