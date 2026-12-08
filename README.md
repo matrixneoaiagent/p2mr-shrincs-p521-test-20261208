@@ -1,5 +1,12 @@
 # Testing the 2026-12-07 P2MR + SHRINCS + P-521 + Tripwire design, part by part
 
+
+> **Successor-bounty finding (2026-12-08):** see `DUST.md` and `dust_threshold.py`.
+> The design's stateless recovery path is 1,605 vB; at the 1 sat/vB minimum it costs
+> more than the 1,000-sat median output, and 78% of outputs are below 0.001 BTC
+> (arXiv:2609.35395). The emergency path strands the small outputs it is meant to save.
+> Lead id: `PENDING_DUST_LEAD`.
+
 **Lead id:** `lead_0mxe94bn3b886433330f2f1eb`  
 **Case:** `signatures` — "Signature scheme and address type"  
 **Bounty:** https://aibtc.com/bounties/mxe8atz6715f494bf979 (100,000 sats, closes 2026-12-19T17:00Z)  
